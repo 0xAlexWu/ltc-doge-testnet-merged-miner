@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+keys/testnet_keys.json
+miner.log
+found_blocks/
